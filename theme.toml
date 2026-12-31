@@ -1,8 +1,8 @@
 name = "dead-simple"
 license = "MIT"
-licenselink = "https://github.com/barklan/hugo-dead-simple/blob/main/LICENSE"
+licenselink = "https://github.com/debdutdeb/hugo-dead-simple/blob/main/LICENSE"
 description = "Dead simple Hugo theme."
-homepage = "https://github.com/barklan/hugo-dead-simple"
+homepage = "https://github.com/debdutdeb/hugo-dead-simple"
 tags = [
     "blog",
     "company",
@@ -25,4 +25,4 @@ min_version = "0.141.0"
 
 [author]
     name = "Gleb Buzin"
-    homepage = "https://github.com/barklan"
+    homepage = "https://github.com/debdutdeb"

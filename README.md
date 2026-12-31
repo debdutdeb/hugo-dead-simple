@@ -4,7 +4,7 @@ Simple hugo theme designed to be dead easy on the reader.
 
 General idea is to stay off of enshittifying trend: no icons, less whitespace, less colors, links are blue, etc...
 
-<img src="https://raw.githubusercontent.com/barklan/hugo-dead-simple/main/images/screenshot.png"/>
+<img src="https://raw.githubusercontent.com/debdutdeb/hugo-dead-simple/main/images/screenshot.png"/>
 
 ## Features
 
@@ -23,4 +23,4 @@ General idea is to stay off of enshittifying trend: no icons, less whitespace, l
 - Mobile-friendly
 
 [Example site, overview of features and configuration.](https://hugo-dead-simple.netlify.app/post/hugo-dead-simple/) \
-[Example site repo.](https://github.com/barklan/hugo-dead-simple-example)
+[Example site repo.](https://github.com/debdutdeb/hugo-dead-simple-example)
